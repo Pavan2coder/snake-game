@@ -1,7 +1,7 @@
 # Snake Game
 
 A classic arcade Snake Game built with Python's `turtle` graphics library.
-
+after we can implement
 ## Features
 - **Visuals:** Lime green snake head with dark green body segments and red food on a dark background.
 - **Controls:** Responsive controls using arrow keys (`Up`, `Down`, `Left`, `Right`).
